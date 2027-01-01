@@ -1,0 +1,1 @@
+import{d as n}from"./index-CE47ooWM.js";function r(){return n()}function t(n){return n}export{r as seedDemo,t as upgradeDemoBundle};

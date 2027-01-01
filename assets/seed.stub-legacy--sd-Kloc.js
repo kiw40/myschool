@@ -1,0 +1,1 @@
+System.register(["./index-legacy-D7cGQNNZ.js"],function(e,n){var t;return e({seedDemo:function(){return t()},upgradeDemoBundle:function(e){return e}}),{setters:[function(e){t=e.d}],execute:function(){}}});
