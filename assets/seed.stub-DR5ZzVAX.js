@@ -1,1 +1,0 @@
-import{t}from"./index-CaaTaKJx.js";function e(){return t()}function n(t){return t}export{e as seedDemo,n as upgradeDemoBundle};
