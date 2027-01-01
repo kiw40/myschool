@@ -1,0 +1,1 @@
+import{t}from"./index-tXXsbqW0.js";function e(){return t()}function n(t){return t}export{e as seedDemo,n as upgradeDemoBundle};
