@@ -1,1 +1,0 @@
-System.register(["./index-legacy-CupuK91d.js"],function(e,n){var t;return e({seedDemo:function(){return t()},upgradeDemoBundle:function(e){return e}}),{setters:[function(e){t=e.t}],execute:function(){}}});
